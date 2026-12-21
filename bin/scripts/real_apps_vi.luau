@@ -5,7 +5,7 @@
 -- icons (picture_load + picture_bind) cleanly via VISE 0.9.5+.
 -- License: MIT
 
-local VERSION = "1.1.0"
+local VERSION = "1.1.1"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")

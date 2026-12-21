@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Apps VI v1.1.0 into: $target"
+Write-Host "Installing Real Apps VI v1.1.1 into: $target"
 $scriptsDir = Join-Path $target 'scripts'
 $libDir = Join-Path $scriptsDir 'lib'
 $iconsDir = Join-Path $scriptsDir 'real_apps_vi_icons'
