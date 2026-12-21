@@ -34,12 +34,14 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Apps VI v1.0.0 into: $target"
+Write-Host "Installing Real Apps VI v1.1.0 into: $target"
 $scriptsDir = Join-Path $target 'scripts'
 $libDir = Join-Path $scriptsDir 'lib'
-New-Item -ItemType Directory -Force -Path $scriptsDir, $libDir | Out-Null
+$iconsDir = Join-Path $scriptsDir 'real_apps_vi_icons'
+New-Item -ItemType Directory -Force -Path $scriptsDir, $libDir, $iconsDir | Out-Null
 
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\real_apps_vi.luau') -Destination (Join-Path $scriptsDir 'real_apps_vi.luau') -Force
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\lib\real_apps_vi_config.luau') -Destination (Join-Path $libDir 'real_apps_vi_config.luau') -Force
+Copy-Item -Path (Join-Path $PSScriptRoot 'bin\scripts\real_apps_vi_icons\*.png') -Destination $iconsDir -Force
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealAppsVI] v1.0.0 loaded".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealAppsVI] v1.1.0 loaded" and "icons bound".' -ForegroundColor Green

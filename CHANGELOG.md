@@ -1,12 +1,10 @@
 # Changelog
 
+## [1.1.0] - 2026-12-21
+- Added custom circular `128x128` phone home-screen icons and `64x64` small header/notification icons for all 5 apps (Uber, Cash App, WhatsApp, Instagram, ChatGPT), bound live via VISE 0.9.5's `vise.gameui.picture_load` + `vise.gameui.picture_bind`.
+- Added `Config.icons_enabled` toggle in `scripts/lib/real_apps_vi_config.luau` and clean unbind on script unload.
+- Updated `Install.ps1` and `Uninstall.ps1` to install/remove `scripts/real_apps_vi_icons/`.
+
 ## [1.0.0] - 2026-12-21
 - Initial release for GTA VI 1.0.2.1 + VISE 0.9.5+.
-- Rebrands 5 in-game phone apps across 60 verified English text labels:
-  - RydeMe -> Uber (9 labels)
-  - BuckMe -> Cash App (21 labels)
-  - WhatUp -> WhatsApp (17 labels)
-  - Snapmatic -> Instagram (5 labels)
-  - WAiNK -> ChatGPT (8 labels)
-- Modular per-app toggle config in `scripts/lib/real_apps_vi_config.luau`.
-- One-click `Install.bat` and `Uninstall.bat` for VODKA / VISE runners.
+- Rebrands 5 in-game phone apps across 60 verified English text labels (RydeMe -> Uber, BuckMe -> Cash App, WhatUp -> WhatsApp, Snapmatic -> Instagram, WAiNK -> ChatGPT).

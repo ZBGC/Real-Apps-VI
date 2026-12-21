@@ -42,4 +42,9 @@ foreach ($f in $files) {
         Write-Host "Removed $f"
     }
 }
+$iconsDir = Join-Path $target 'scripts\real_apps_vi_icons'
+if (Test-Path -LiteralPath $iconsDir) {
+    Remove-Item -LiteralPath $iconsDir -Recurse -Force
+    Write-Host "Removed $iconsDir"
+}
 Write-Host 'Real Apps VI uninstalled cleanly.' -ForegroundColor Green
