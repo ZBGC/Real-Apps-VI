@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.2.0] - 2026-12-21
+- **Complete Phone Home Screen Expansion (+11 Apps / +22 Crisp `128x128` & `64x64` Icons / +19 Labels — Now 16 Apps, 32 Icons & 79 Labels Total!):**
+  - **Weather → The Weather Channel** (`app_icon_weather` + 2 labels)
+  - **News / Weazel News → Miami Herald** (`app_icon_news` + 3 labels)
+  - **Map → Google Maps** (`app_icon_map` iconic 4-color pin)
+  - **Gallery → Photos** (`app_icon_gallery` iOS 8-petal rainbow flower + 5 labels)
+  - **Camera → Pro Camera** (`app_icon_camera` brushed titanium + sapphire lens)
+  - **Fitness → Apple Fitness** (`app_icon_fitness` glowing triple concentric rings)
+  - **Dating → Tinder** (`app_icon_dating` coral-orange gradient flame)
+  - **DacityCoin → Coinbase** (`app_icon_crypto` + 2 labels)
+  - **Vice City Real Estate → Zillow** (`app_icon_property` + 3 labels)
+  - **Scooter Bros → AAA Roadside** (`app_icon_vehicle_management` + 4 labels)
+  - **Reminders → iOS Reminders** (`app_icon_reminder`)
+- Updated `docs/icons_preview.png` with a full 4×4 contact sheet showcasing all 16 home-screen icons.
+
 ## [1.1.1] - 2026-12-21
 - Scaled all 5 circular phone home-screen icons to full-bleed `128x128` diameter (`0..127`) with larger, bolder inner emblems so they match stock GTA VI phone icons 1:1 in size.
 

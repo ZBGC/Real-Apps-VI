@@ -1,32 +1,47 @@
 # Real Apps VI (VISE Edition)
 
-**Rebrands GTA VI's in-game smartphone apps — BOTH app names AND home-screen / header icons — cleanly via VISE 0.9.5+.**
+**Rebrands GTA VI's entire in-game smartphone home screen — 16 real-world apps with BOTH app names AND crisp full-bleed `128x128` / `64x64` icons — cleanly via VISE 0.9.5+ (zero ViceHook, zero `.rpf` edits).**
 
 Part of the **Real Miami Suite**:
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map & HUD place names)*
-- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(3D exterior signage `.dgtex` overrides: Kaseya Center, Hard Rock Stadium, E11EVEN, Shell, Chase, Citibank, Wells Fargo, Bank of America, TD Bank)*
-- **Real-Apps-VI** *(this repo — in-game phone app names + custom home-screen icons)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(154 real South Florida places, parks, stadiums & highways)*
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(69 3D world signs, 15 live Florida license plates & Miami-Dade Metrorail)*
+- **Real-Apps-VI** *(this repo — complete smartphone home-screen apps & icons)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(45 real car makes + 55 real firearm brands/models)*
+- [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One bundle of all 4 mods)*
 
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
 
 ---
 
-## Included Phone App Rebrands (60 Labels + 10 Home & Small Icons)
+## Included Phone App Rebrands (79 Labels + 32 Home & Small Icons)
 
-| In-Game App | Real-World App | Labels | Home Tile & Small Icon Keys (`ttdb_ui.ttpf`) | Toggle Key |
+| In-Game App | Real-World App | Labels | Home Tile (`128x128`) & Small (`64x64`) Icon Keys | Toggle Key |
 |---|---|---:|---|---|
-| **RydeMe** | **Uber** | 9 | `app_icon_taxi` (`0xDA894B11C537CEA3`) · `_small` (`0x5258A6679AD39175`) | `uber` |
-| **BuckMe** | **Cash App** | 21 | `app_icon_payment` (`0x156F0D13148B5B28`) · `_small` (`0xB0D6B9AC7C0A906E`) | `cashapp` |
-| **WhatUp** | **WhatsApp** | 17 | `app_icon_text_messenger` (`0xCD6D915AFE40B53A`) · `_small` (`0x3656CF6A2E116706`) | `whatsapp` |
-| **Snapmatic** | **Instagram** | 5 | `app_icon_social_media` (`0x2F76EE0DE2C140A5`) · `_small` (`0x7F9823C73700F193`) | `instagram` |
-| **WAiNK** | **ChatGPT** | 8 | `app_icon_ai_assistant` (`0xF697BDD61881D527`) · `_small` (`0x6F2F359F5D2F6DF1`) | `chatgpt` |
+| **RydeMe** | **Uber** | 9 | `app_icon_taxi` · `app_icon_taxi_small` | `uber` |
+| **BuckMe** | **Cash App** | 21 | `app_icon_payment` · `app_icon_payment_small` | `cashapp` |
+| **WhatUp** | **WhatsApp** | 17 | `app_icon_text_messenger` · `app_icon_text_messenger_small` | `whatsapp` |
+| **Snapmatic** | **Instagram** | 5 | `app_icon_social_media` · `app_icon_social_media_small` | `instagram` |
+| **WAiNK** | **ChatGPT** | 8 | `app_icon_ai_assistant` · `app_icon_ai_assistant_small` | `chatgpt` |
+| **Weather** | **The Weather Channel** | 2 | `app_icon_weather` · `app_icon_weather_small` | `weather` |
+| **News / Weazel News** | **Miami Herald** | 3 | `app_icon_news` · `app_icon_news_small` | `news` |
+| **Map** | **Google Maps** | — | `app_icon_map` · `app_icon_map_small` | `maps` |
+| **Gallery** | **Photos** | 5 | `app_icon_gallery` · `app_icon_gallery_small` | `photos` |
+| **Camera** | **Pro Camera** | — | `app_icon_camera` · `app_icon_camera_small` | `camera` |
+| **Fitness** | **Apple Fitness** | — | `app_icon_fitness` · `app_icon_fitness_small` | `fitness` |
+| **Dating** | **Tinder** | — | `app_icon_dating` · `app_icon_dating_small` | `tinder` |
+| **DacityCoin** | **Coinbase** | 2 | `app_icon_crypto` · `app_icon_crypto_small` | `coinbase` |
+| **Vice City Real Estate** | **Zillow** | 3 | `app_icon_property` · `app_icon_property_small` | `zillow` |
+| **Scooter Bros** | **AAA Roadside** | 4 | `app_icon_vehicle_management` · `_small` | `aaa` |
+| **Reminders** | **iOS Reminders** | — | `app_icon_reminder` · `app_icon_reminder_small` | `reminders` |
+
+*(Note: GTA VI's in-game phone does not ship a stock Eyefind/Browser app icon in `ttdb_ui.ttpf`; every stock home-screen app that exists in build `1.0.2.1` is covered above.)*
 
 ---
 
 ## Features
-- **Custom Phone Home-Screen Icons (v1.1.0+):** Replaces both the `128x128` home-screen circular icons and `64x64` small header/notification icons at runtime using VISE 0.9.5's `vise.gameui.picture_load` + `vise.gameui.picture_bind`.
-- **Zero crashes & zero `.rpf` edits:** Uses VISE's native `text_override` and `picture_bind` hooks; cleanly reverts everything on unload.
-- **Standalone & compatible:** Works alongside Homestead, VICEHUSTLING, Bank Heist Mod, and Leonida Exchange.
+- **Complete Home-Screen Visual Overhaul (v1.2.0):** Replaces both the `128x128` circular home-screen icons and `64x64` small header/notification icons for all **16** stock phone apps via VISE 0.9.5's `vise.gameui.picture_load` + `vise.gameui.picture_bind`.
+- **Zero crashes & zero `.rpf` edits:** Cleanly reverts all text and icon bindings on unload.
+- **Compatible with the full Real Miami Suite:** Uses just **79** text slots so it runs safely alongside **Real South Florida v1.2.0** (302) + **Real Brands VI v1.0.1** (116) + third-party scripts (`497 / 512` slots).
 - **Per-app & icon toggles:** Edit `scripts\lib\real_apps_vi_config.luau` to toggle individual apps or set `Config.icons_enabled = false` for text-only mode.
 
 ---
@@ -44,8 +59,8 @@ Part of the **Real Miami Suite**:
    - *Manual install:* copy `bin\scripts\real_apps_vi.luau`, `bin\scripts\lib\real_apps_vi_config.luau`, and `bin\scripts\real_apps_vi_icons\` into your VISE `scripts\` folder.
 4. Launch GTA VI and check `vise.log` for:
    ```text
-   [RealAppsVI] v1.1.0 loaded: 60 app label(s) overridden (0 failed)
-   [RealAppsVI] v1.1.0 icons bound: 10 phone icon(s) overridden (0 failed)
+   [RealAppsVI] v1.2.0 loaded: 79 app label(s) overridden (0 failed)
+   [RealAppsVI] v1.2.0 icons bound: 32 phone icon(s) overridden (0 failed)
    ```
 
 ---
