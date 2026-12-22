@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.2.1] - 2026-12-21
+- Added `Config.compact_labels = true` (default) keeping all **16** phone app titles & primary prompts (**54** slots) + all **32** crisp home/small icons, while moving 25 obscure long tutorial/stats sentences into `Config.extended_apps` (auto-enabled when `compact_labels = false`). Frees 25 VISE slots so **Real Brands VI v1.1.0** can run all **46 iconic real car models** simultaneously inside the full **Real Florida Overhaul** under VISE's 512 cap!
+
 ## [1.2.0] - 2026-12-21
 - **Complete Phone Home Screen Expansion (+11 Apps / +22 Crisp `128x128` & `64x64` Icons / +19 Labels — Now 16 Apps, 32 Icons & 79 Labels Total!):**
   - **Weather → The Weather Channel** (`app_icon_weather` + 2 labels)

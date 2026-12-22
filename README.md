@@ -41,7 +41,7 @@ Part of the **Real Miami Suite**:
 ## Features
 - **Complete Home-Screen Visual Overhaul (v1.2.0):** Replaces both the `128x128` circular home-screen icons and `64x64` small header/notification icons for all **16** stock phone apps via VISE 0.9.5's `vise.gameui.picture_load` + `vise.gameui.picture_bind`.
 - **Zero crashes & zero `.rpf` edits:** Cleanly reverts all text and icon bindings on unload.
-- **Compatible with the full Real Miami Suite:** Uses just **79** text slots so it runs safely alongside **Real South Florida v1.2.0** (302) + **Real Brands VI v1.0.1** (116) + third-party scripts (`497 / 512` slots).
+- **Compatible with the full Real Miami Suite:** Defaults to `Config.compact_labels = true` (**54** core app title slots + all **32** icons; set `false` for all 79 labels incl. extended stats/tutorials), freeing headroom so **Real South Florida v1.2.0** (302) + **Real Brands VI v1.1.0** (149 incl. 46 iconic car models!) + **Real Apps VI v1.2.1** (54) all run simultaneously under VISE's 512 global cap (`505 / 512`)!
 - **Per-app & icon toggles:** Edit `scripts\lib\real_apps_vi_config.luau` to toggle individual apps or set `Config.icons_enabled = false` for text-only mode.
 
 ---
@@ -59,8 +59,8 @@ Part of the **Real Miami Suite**:
    - *Manual install:* copy `bin\scripts\real_apps_vi.luau`, `bin\scripts\lib\real_apps_vi_config.luau`, and `bin\scripts\real_apps_vi_icons\` into your VISE `scripts\` folder.
 4. Launch GTA VI and check `vise.log` for:
    ```text
-   [RealAppsVI] v1.2.0 loaded: 79 app label(s) overridden (0 failed)
-   [RealAppsVI] v1.2.0 icons bound: 32 phone icon(s) overridden (0 failed)
+   [RealAppsVI] v1.2.1 loaded: 54 app label(s) overridden (0 failed)
+   [RealAppsVI] v1.2.1 icons bound: 32 phone icon(s) overridden (0 failed)
    ```
 
 ---
