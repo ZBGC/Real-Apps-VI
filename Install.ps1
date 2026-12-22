@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Apps VI v1.2.1 into a VISE 0.9.5+ runner folder (VODKA / larp / VIctory).
+# Install.ps1 - Installs Real Apps VI v1.3.0 into a VISE 0.9.5+ runner folder (VODKA / larp / VIctory).
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Apps VI v1.2.1 into: $target"
+Write-Host "Installing Real Apps VI v1.3.0 into: $target"
 $scriptsDir = Join-Path $target 'scripts'
 $libDir = Join-Path $scriptsDir 'lib'
 $iconsDir = Join-Path $scriptsDir 'real_apps_vi_icons'
@@ -44,4 +44,4 @@ Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\real_apps_vi.luau')
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\lib\real_apps_vi_config.luau') -Destination (Join-Path $libDir 'real_apps_vi_config.luau') -Force
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\scripts\real_apps_vi_icons\*.png') -Destination $iconsDir -Force
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealAppsVI] v1.2.1 loaded" and "icons bound".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealAppsVI] v1.3.0 loaded", icons, in-app branding & Miami wallpapers.' -ForegroundColor Green

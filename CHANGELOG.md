@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.0] - 2026-12-21
+- **100% Complete Home Screen, In-App Branding & Miami Phone Wallpapers (0 Extra VISE Text Slots!):**
+  - **Last 2 Home-Screen Icons:** Added glossy full-bleed iOS-style **Phone / Contacts** (`app_icon_contacts` + `_small`) and **Settings** (`app_icon_settings` + `_small`) — now **18 / 18 apps (36 icons)** unified!
+  - **In-App Splash & Header Branding (`inapp_assets`):** Replaces **Cash App** tiled emerald `$` background (`0x402CF0E3091E8C12`) & mini HUD `$` (`0x2EF3AC1CFEFF1484`), **Coinbase** full-screen blue launch splash (`0x326332501E829C22`), and **AAA Roadside** in-app avatar (`0xB4D73C63634DC0F8`).
+  - **Custom Miami Phone Wallpapers (`Config.wallpapers_enabled = true`):** Overrides all 8 stock phone lock/home wallpapers with custom **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers.
+
 ## [1.2.1] - 2026-12-21
 - Added `Config.compact_labels = true` (default) keeping all **16** phone app titles & primary prompts (**54** slots) + all **32** crisp home/small icons, while moving 25 obscure long tutorial/stats sentences into `Config.extended_apps` (auto-enabled when `compact_labels = false`). Frees 25 VISE slots so **Real Brands VI v1.1.0** can run all **46 iconic real car models** simultaneously inside the full **Real Florida Overhaul** under VISE's 512 cap!
 

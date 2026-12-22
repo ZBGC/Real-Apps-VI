@@ -1,19 +1,19 @@
 # Real Apps VI (VISE Edition)
 
-**Rebrands GTA VI's entire in-game smartphone home screen — 16 real-world apps with BOTH app names AND crisp full-bleed `128x128` / `64x64` icons — cleanly via VISE 0.9.5+ (zero ViceHook, zero `.rpf` edits).**
+**Rebrands 100% of GTA VI's in-game smartphone — all 18 home-screen apps (36 full-bleed `128x128` / `64x64` icons), in-app splash/header branding (Cash App, Coinbase, AAA), AND custom Miami Vice Sunset / Brickell Skyline wallpapers — cleanly via VISE 0.9.5+ (zero ViceHook, zero `.rpf` edits).**
 
 Part of the **Real Miami Suite**:
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(154 real South Florida places, parks, stadiums & highways)*
-- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(69 3D world signs, 15 live Florida license plates & Miami-Dade Metrorail)*
-- **Real-Apps-VI** *(this repo — complete smartphone home-screen apps & icons)*
-- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(45 real car makes + 55 real firearm brands/models)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(154 real South Florida places, parks, stadiums & highways + 10 custom Miami map blips)*
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(88 3D world signs, Florida plates, police/EMS & Metrorail)*
+- **Real-Apps-VI** *(this repo — 100% smartphone home screen, in-app branding & Miami wallpapers)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(45 car makes, 46 models, 41 firearms + 99 `.dgtex`: 82 badges, Chevy gauge, 8 ammo boxes & 8 Miami sports jerseys)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One bundle of all 4 mods)*
 
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
 
 ---
 
-## Included Phone App Rebrands (79 Labels + 32 Home & Small Icons)
+## Included Phone App Rebrands (18 Apps · 36 Home/Small Icons + In-App Branding + 8 Miami Wallpapers)
 
 | In-Game App | Real-World App | Labels | Home Tile (`128x128`) & Small (`64x64`) Icon Keys | Toggle Key |
 |---|---|---:|---|---|
@@ -33,16 +33,23 @@ Part of the **Real Miami Suite**:
 | **Vice City Real Estate** | **Zillow** | 3 | `app_icon_property` · `app_icon_property_small` | `zillow` |
 | **Scooter Bros** | **AAA Roadside** | 4 | `app_icon_vehicle_management` · `_small` | `aaa` |
 | **Reminders** | **iOS Reminders** | — | `app_icon_reminder` · `app_icon_reminder_small` | `reminders` |
+| **Contacts / Phone** | **Phone** | — | `app_icon_contacts` · `app_icon_contacts_small` | `phone` |
+| **Settings** | **Settings** | — | `app_icon_settings` · `app_icon_settings_small` | `settings` |
+
+### New in `v1.3.0` (0 Extra Text Slots!)
+- **100% Unified Home Screen:** Added matching glossy iOS-style **Phone** (`app_icon_contacts`) and **Settings** (`app_icon_settings`) icons so every single tile on the phone matches seamlessly.
+- **In-App Branding (`inapp_assets`):** Replaces the **Cash App** tiled background (`0x402CF0E3091E8C12`) & mini HUD `$` emblem (`0x2EF3AC1CFEFF1484`), **Coinbase** full-screen launch splash (`0x326332501E829C22`), and **AAA Roadside** in-app avatar (`0xB4D73C63634DC0F8`).
+- **Custom Miami Phone Wallpapers (`Config.wallpapers_enabled = true`):** Replaces all 8 stock phone lock/home wallpapers with crisp **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers.
 
 *(Note: GTA VI's in-game phone does not ship a stock Eyefind/Browser app icon in `ttdb_ui.ttpf`; every stock home-screen app that exists in build `1.0.2.1` is covered above.)*
 
 ---
 
 ## Features
-- **Complete Home-Screen Visual Overhaul (v1.2.0):** Replaces both the `128x128` circular home-screen icons and `64x64` small header/notification icons for all **16** stock phone apps via VISE 0.9.5's `vise.gameui.picture_load` + `vise.gameui.picture_bind`.
-- **Zero crashes & zero `.rpf` edits:** Cleanly reverts all text and icon bindings on unload.
-- **Compatible with the full Real Miami Suite:** Defaults to `Config.compact_labels = true` (**54** core app title slots + all **32** icons; set `false` for all 79 labels incl. extended stats/tutorials), freeing headroom so **Real South Florida v1.2.0** (302) + **Real Brands VI v1.1.0** (149 incl. 46 iconic car models!) + **Real Apps VI v1.2.1** (54) all run simultaneously under VISE's 512 global cap (`505 / 512`)!
-- **Per-app & icon toggles:** Edit `scripts\lib\real_apps_vi_config.luau` to toggle individual apps or set `Config.icons_enabled = false` for text-only mode.
+- **100% Home-Screen, In-App & Wallpaper Overhaul (`v1.3.0`):** Replaces all **18** stock phone apps (**36** icons), **4** in-app splash/header textures, and **8** phone wallpapers via VISE 0.9.5's `vise.gameui.picture_load` + `vise.gameui.picture_bind` using **zero extra text slots**.
+- **Zero crashes & zero `.rpf` edits:** Cleanly reverts all text, icon, in-app, and wallpaper bindings on unload.
+- **Compatible with the full Real Miami Suite:** Defaults to `Config.compact_labels = true` (**54** core app title slots + all **48** visual bindings; set `false` for all 79 labels incl. extended stats/tutorials), freeing headroom so **Real South Florida v1.3.0** (302) + **Real Brands VI v1.3.0** (149 incl. 46 iconic car models!) + **Real Apps VI v1.3.0** (54) all run simultaneously under VISE's 512 global cap (`505 / 512`)!
+- **Per-app, icon & wallpaper toggles:** Edit `scripts\lib\real_apps_vi_config.luau` to toggle individual apps, `Config.icons_enabled`, or `Config.wallpapers_enabled`.
 
 ---
 
@@ -59,8 +66,8 @@ Part of the **Real Miami Suite**:
    - *Manual install:* copy `bin\scripts\real_apps_vi.luau`, `bin\scripts\lib\real_apps_vi_config.luau`, and `bin\scripts\real_apps_vi_icons\` into your VISE `scripts\` folder.
 4. Launch GTA VI and check `vise.log` for:
    ```text
-   [RealAppsVI] v1.2.1 loaded: 54 app label(s) overridden (0 failed)
-   [RealAppsVI] v1.2.1 icons bound: 32 phone icon(s) overridden (0 failed)
+   [RealAppsVI] v1.3.0 loaded: 54 app label(s) overridden (0 failed)
+   [RealAppsVI] v1.3.0 visuals bound: 36 icons + 4 in-app + 8 wallpapers (0 failed)
    ```
 
 ---
