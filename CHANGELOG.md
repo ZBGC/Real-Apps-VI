@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.5.0] - 2026-12-22
+- **Auto 10-Language Localization (`LOCALIZATION::GET_CURRENT_LANGUAGE`):**
+  - Automatically detects GTA VI's active language at startup (**EN / FR / ES / DE / PT / IT / PL / RU / JA / KO / ZH-CN / ZH-TW**) via `scripts/lib/real_apps_vi_i18n.luau`.
+  - Translates smartphone action prompts & labels (*Book an Uber*, *Open WhatsApp*, *WhatsApp message sent.*, *Weather*, *Photos*, *Uber Trips*, etc.) while keeping global app brands (*Uber, WhatsApp, Instagram, Cash App, ChatGPT, Coinbase, Zillow, Miami Herald*) authentic.
+  - Set `Config.language = "auto"` (default) or force any language code in `scripts/lib/real_apps_vi_config.luau`.
+
 ## [1.4.0] - 2026-12-21
 - **Zero-Overflow Dual-Store Architecture + Native `.dgtex` Phone Visuals (`0` `gameui.text_override` slots, `0` `picture_bind` slots!):**
   - Converted all **48 phone visual overrides** (**36** home/small icons across all 18 apps + **4** in-app branding screens for Cash App, Coinbase & AAA + **8** Miami Vice Sunset / Brickell Neon wallpapers) from `picture_bind` to native **`.dgtex`** overrides in `mods\textures\real-apps\{icons,inapp,wallpapers}\` — completely eliminating VISE's 16-slot `picture_bind` `out_of_memory` limit so 100% of icons, splashes, and wallpapers load every single time! (Also fixed 1-digit hex typo on `camera_small` `0x6182BAD3FA62F297`.)

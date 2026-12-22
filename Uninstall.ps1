@@ -34,7 +34,8 @@ if (-not $target) {
 
 $files = @(
     (Join-Path $target 'scripts\real_apps_vi.luau'),
-    (Join-Path $target 'scripts\lib\real_apps_vi_config.luau')
+    (Join-Path $target 'scripts\lib\real_apps_vi_config.luau'),
+    (Join-Path $target 'scripts\lib\real_apps_vi_i18n.luau')
 )
 foreach ($f in $files) {
     if (Test-Path -LiteralPath $f) {
