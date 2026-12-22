@@ -1,12 +1,14 @@
 # Real Apps VI (VISE Edition)
 
+![Real Apps VI](docs/banner.jpg)
+
 **Rebrands 100% of GTA VI's in-game smartphone — all 18 home-screen apps (36 full-bleed `128x128` / `64x64` icons), in-app splash/header branding (Cash App, Coinbase, AAA), AND custom Miami Vice Sunset / Brickell Skyline wallpapers — cleanly via VISE 0.9.5+ (zero ViceHook, zero `.rpf` edits).**
 
 Part of the **Real Miami Suite**:
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(154 real South Florida places, parks, stadiums & highways + 10 custom Miami map blips)*
-- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(88 3D world signs, Florida plates, police/EMS & Metrorail)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map, logo pins and The Wharf)*
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(1,879 real road signs, real storefronts, gas stations and banks, police cars and Florida plates)*
 - **Real-Apps-VI** *(this repo — 100% smartphone home screen, in-app branding & Miami wallpapers)*
-- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(45 car makes, 46 models, 41 firearms + 99 `.dgtex`: 82 badges, Chevy gauge, 8 ammo boxes & 8 Miami sports jerseys)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(740 real car and gun names, badges, jerseys and streetwear)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One bundle of all 4 mods)*
 
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
