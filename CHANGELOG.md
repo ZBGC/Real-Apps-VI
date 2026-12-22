@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.0] - 2026-12-21
+- **Zero-Overflow Dual-Store Architecture + Native `.dgtex` Phone Visuals (`0` `gameui.text_override` slots, `0` `picture_bind` slots!):**
+  - Converted all **48 phone visual overrides** (**36** home/small icons across all 18 apps + **4** in-app branding screens for Cash App, Coinbase & AAA + **8** Miami Vice Sunset / Brickell Neon wallpapers) from `picture_bind` to native **`.dgtex`** overrides in `mods\textures\real-apps\{icons,inapp,wallpapers}\` — completely eliminating VISE's 16-slot `picture_bind` `out_of_memory` limit so 100% of icons, splashes, and wallpapers load every single time! (Also fixed 1-digit hex typo on `camera_small` `0x6182BAD3FA62F297`.)
+  - Switched text overrides to VISE's dedicated **`VISE::_SET_TEXT_LABEL`** store (with automatic fallback to `vise.gameui.text_override`) and updated `Install.ps1` to configure `text_label_max_overrides = 1024` + `text_label_store_kib = 1024` in `vise.ini`.
+  - Enabled **all 79 phone app labels by default** (`Config.compact_labels = false`) with zero slot pressure on other mods!
+
 ## [1.3.0] - 2026-12-21
 - **100% Complete Home Screen, In-App Branding & Miami Phone Wallpapers (0 Extra VISE Text Slots!):**
   - **Last 2 Home-Screen Icons:** Added glossy full-bleed iOS-style **Phone / Contacts** (`app_icon_contacts` + `_small`) and **Settings** (`app_icon_settings` + `_small`) — now **18 / 18 apps (36 icons)** unified!
