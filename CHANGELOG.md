@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.5.2] - 2026-12-23
+- **New phone icon:** the green iPhone look, large, small and on the call screen.
+- **Chase** picture for the bank contact, and a sharper Apple mark.
+
 ## [1.5.1] - 2026-12-22
 - **Fix:** the Cash App background and the eight wallpapers had small broken blocks in them. They have been made again.
 

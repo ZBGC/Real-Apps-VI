@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Apps VI v1.5.1 (79 Labels via 1,024-slot VISE::_SET_TEXT_LABEL + Auto 10-Language i18n + 48 Native .dgtex Icons, In-App & Wallpapers).
+# Install.ps1 - Installs Real Apps VI v1.5.2 (79 Labels via 1,024-slot VISE::_SET_TEXT_LABEL + Auto 10-Language i18n + 48 Native .dgtex Icons, In-App & Wallpapers).
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -82,7 +82,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll and plugins\vise-luau.asi in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Apps VI v1.5.1 (79 Labels + Auto 10-Language i18n + 48 Native .dgtex Icons, In-App & Wallpapers) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Apps VI v1.5.2 (79 Labels + Auto 10-Language i18n + 48 Native .dgtex Icons, In-App & Wallpapers) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts
 $scriptsDir = Join-Path $target 'scripts'
