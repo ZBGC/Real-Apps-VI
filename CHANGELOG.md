@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.5.1] - 2026-12-22
+- **Fix:** the Cash App background and the eight wallpapers had small broken blocks in them. They have been made again.
+
 ## [1.5.0] - 2026-12-22
 - **Auto 10-Language Localization (`LOCALIZATION::GET_CURRENT_LANGUAGE`):**
   - Automatically detects GTA VI's active language at startup (**EN / FR / ES / DE / PT / IT / PL / RU / JA / KO / ZH-CN / ZH-TW**) via `scripts/lib/real_apps_vi_i18n.luau`.

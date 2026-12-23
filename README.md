@@ -5,10 +5,10 @@
 **Rebrands 100% of GTA VI's in-game smartphone — all 18 home-screen apps (36 full-bleed `128x128` / `64x64` icons), in-app splash/header branding (Cash App, Coinbase, AAA), AND custom Miami Vice Sunset / Brickell Skyline wallpapers — cleanly via VISE 0.9.5+ (zero ViceHook, zero `.rpf` edits).**
 
 Part of the **Real Miami Suite**:
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map, logo pins and The Wharf)*
-- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(1,879 real road signs, real storefronts, gas stations and banks, police cars and Florida plates)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map and real logo pins)*
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(2,012 real road sign models, real storefronts, gas stations and banks, 197 police and civic car decals, billboards and Florida plates)*
 - **Real-Apps-VI** *(this repo — 100% smartphone home screen, in-app branding & Miami wallpapers)*
-- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(740 real car and gun names, badges, jerseys and streetwear)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,045 real car, gun and clothing names, real badges, jerseys and clothes)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One bundle of all 4 mods)*
 
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
@@ -68,8 +68,7 @@ Part of the **Real Miami Suite**:
    - *Manual install:* copy `bin\scripts\real_apps_vi.luau`, `bin\scripts\lib\real_apps_vi_config.luau`, and `bin\scripts\real_apps_vi_icons\` into your VISE `scripts\` folder.
 4. Launch GTA VI and check `vise.log` for:
    ```text
-   [RealAppsVI] v1.3.0 loaded: 54 app label(s) overridden (0 failed)
-   [RealAppsVI] v1.3.0 visuals bound: 36 icons + 4 in-app + 8 wallpapers (0 failed)
+   [RealAppsVI] v1.5.1
    ```
 
 ---
@@ -80,4 +79,4 @@ Double-click **`Uninstall.bat`**, or delete `scripts\real_apps_vi.luau`, `script
 ---
 
 ## License
-MIT License — see [LICENSE](LICENSE). All code and custom icon artwork in this repository are 100% original. All brand names and trademarks belong to their respective owners; for non-commercial offline single-player immersion only.
+MIT License — see [LICENSE](LICENSE). The scripts and drawn artwork are original. All brand names and trademarks belong to their respective owners; for non-commercial offline single-player immersion only.
