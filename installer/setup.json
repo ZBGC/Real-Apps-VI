@@ -1,7 +1,7 @@
 {
  "id": "Real Apps VI",
  "title": "Real Apps VI",
- "version": "1.5.3",
+ "version": "1.6.0",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -20,8 +20,8 @@
     "scripts/lib/real_apps_vi_*.luau",
     "scripts/real_apps_vi.luau"
    ],
-   "count": 54,
-   "bytes": 6116088
+   "count": 108,
+   "bytes": 11607800
   }
  ],
  "roots": [],

@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.6.0] - 2026-12-24
+- **Official icons for all 18 apps:** WhatsApp, ChatGPT with its white background, Instagram, Uber, Cash App, Coinbase, Tinder, Zillow, Google Maps, The Weather Channel, Miami Herald, AAA and Apple's own apps, as rounded squares like on a real iPhone.
+- **Inside the apps:** real start screens for Tinder, Zillow, Uber, Cash App, Coinbase and AAA, the WhatsApp chat background, a green Cash App from the card to the savings page, and the iPhone's green and red call buttons.
+- **Profile pictures** of real brands on Instagram: Nike, 7-Eleven, Popeyes, Arby's, Checkers, Sprite, Budweiser, Corona, Beck's, Cheetos, TMZ, Topgolf, Miami International Airport, Miami Police and Miami Beach Police.
+
 ## [1.5.3] - 2026-12-24
 - **New installer:** one window with Install, Update and Uninstall.
 

@@ -2,18 +2,21 @@
 
 ![Real Apps VI](docs/banner.jpg)
 
-**Rebrands 100% of GTA VI's in-game smartphone — all 18 home-screen apps (36 full-bleed `128x128` / `64x64` icons), in-app splash/header branding (Cash App, Coinbase, AAA), AND custom Miami Vice Sunset / Brickell Skyline wallpapers — cleanly via VISE 0.9.5+ (zero ViceHook, zero `.rpf` edits).**
+**Real names, official icons and real start screens for all 18 apps on GTA VI's phone, through VISE 0.9.5 or newer.**
 
 Part of the **Real Miami Suite**:
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map and real logo pins)*
 - [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(2,012 real road sign models, real storefronts, gas stations and banks, 197 police and civic car decals, billboards and Florida plates)*
+- [Real-iPhone](https://github.com/ZBGC/Real-iPhone) *(the phone itself as an iPhone 18 Pro)*
 - **Real-Apps-VI** *(this repo — 100% smartphone home screen, in-app branding & Miami wallpapers)*
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,045 real car, gun and clothing names, real badges, jerseys and clothes)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One bundle of all 4 mods)*
 
-![Real Apps VI Icons Preview](docs/icons_preview.png)
+## New in v1.6.0
 
----
+- **Official icons for all 18 apps:** WhatsApp, ChatGPT with its white background, Instagram, Uber, Cash App, Coinbase, Tinder, Zillow, Google Maps, The Weather Channel, Miami Herald, AAA and Apple's own apps, as rounded squares like on a real iPhone.
+- **Inside the apps:** real start screens for Tinder, Zillow, Uber, Cash App, Coinbase and AAA, the WhatsApp chat background, a green Cash App from the card to the savings page, and the iPhone's green and red call buttons.
+- **Profile pictures** of real brands on Instagram: Nike, 7-Eleven, Popeyes, Arby's, Checkers, Sprite, Budweiser, Corona, Beck's, Cheetos, TMZ, Topgolf, Miami International Airport, Miami Police and Miami Beach Police.
 
 ## Included Phone App Rebrands (18 Apps · 36 Home/Small Icons + In-App Branding + 8 Miami Wallpapers)
 
@@ -68,7 +71,7 @@ Part of the **Real Miami Suite**:
    - *Manual install:* copy `bin\scripts\real_apps_vi.luau`, `bin\scripts\lib\real_apps_vi_config.luau`, and `bin\scripts\real_apps_vi_icons\` into your VISE `scripts\` folder.
 4. Launch GTA VI and check `vise.log` for:
    ```text
-   [RealAppsVI] v1.5.3
+   [RealAppsVI] v1.6.0
    ```
 
 ---
