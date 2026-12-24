@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.5.3] - 2026-12-24
+- **New installer:** one window with Install, Update and Uninstall.
+
 ## [1.5.2] - 2026-12-23
 - **New phone icon:** the green iPhone look, large, small and on the call screen.
 - **Chase** picture for the bank contact, and a sharper Apple mark.

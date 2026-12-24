@@ -68,7 +68,7 @@ Part of the **Real Miami Suite**:
    - *Manual install:* copy `bin\scripts\real_apps_vi.luau`, `bin\scripts\lib\real_apps_vi_config.luau`, and `bin\scripts\real_apps_vi_icons\` into your VISE `scripts\` folder.
 4. Launch GTA VI and check `vise.log` for:
    ```text
-   [RealAppsVI] v1.5.2
+   [RealAppsVI] v1.5.3
    ```
 
 ---
