@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.6.1] - 2026-12-24
+- **New installer.** It finds Tequila as well as VODKA, and the folder it is started from.
+
 ## [1.6.0] - 2026-12-24
 - **Official icons for all 18 apps:** WhatsApp, ChatGPT with its white background, Instagram, Uber, Cash App, Coinbase, Tinder, Zillow, Google Maps, The Weather Channel, Miami Herald, AAA and Apple's own apps, as rounded squares like on a real iPhone.
 - **Inside the apps:** real start screens for Tinder, Zillow, Uber, Cash App, Coinbase and AAA, the WhatsApp chat background, a green Cash App from the card to the savings page, and the iPhone's green and red call buttons.
