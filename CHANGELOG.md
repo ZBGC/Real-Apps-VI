@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.6.2] - 2026-12-25
+- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.6.
+
 ## [1.6.1] - 2026-12-24
 - **New installer.** It finds Tequila as well as VODKA, and the folder it is started from.
 

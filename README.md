@@ -12,6 +12,10 @@ Part of the **Real Miami Suite**:
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,045 real car, gun and clothing names, real badges, jerseys and clothes)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One bundle of all 4 mods)*
 
+## New in v1.6.2
+
+- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.6.
+
 ## New in v1.6.1
 
 - **New installer.** It finds Tequila as well as VODKA, and the folder it is started from.
@@ -75,7 +79,7 @@ Part of the **Real Miami Suite**:
    - *Manual install:* copy `bin\scripts\real_apps_vi.luau`, `bin\scripts\lib\real_apps_vi_config.luau`, and `bin\scripts\real_apps_vi_icons\` into your VISE `scripts\` folder.
 4. Launch GTA VI and check `vise.log` for:
    ```text
-   [RealAppsVI] v1.6.1
+   [RealAppsVI] v1.6.2
    ```
 
 ---
