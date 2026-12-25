@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.6.3] - 2026-12-25
+- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.7.
+
 ## [1.6.2] - 2026-12-25
 - **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.6.
 
