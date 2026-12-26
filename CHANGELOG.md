@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0] - 2026-12-26
+- **Cleaned Square App Icons, Cash App Bank Swap & Wallpapers (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**
+  - Cleaned outer edges on **36 square app icons** so they sit flush inside the square selection ring with zero rounded-mask border artifacts.
+  - Added **2 new Cash App icons** (`real_apps_vi_cashapp_premium.dgtex` & `_small.dgtex`) turning the purple bank icon into Cash App.
+  - Updated all **8 app wallpapers** to align cleanly with the tighter Dynamic Island top status bar (pairs directly with Real iPhone v1.3.0).
+- **Synced Script Headers:** updated header comments, `VERSION` string, and `vise.mod.json` to `1.8.0`.
+
 ## [1.7.2] - 2026-12-26
 - **Synced v3.1.0 Release Alignment:** updated script version headers, `vise.mod.json`, and `Install.bat` to `1.7.2`.
 
