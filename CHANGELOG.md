@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.7.0] - 2026-12-26
+- **VISE v1.0.0 ready:** updated installer to set `text_label_max_overrides = 4096` and `text_label_store_kib = 2048` in `vise.ini`, added schema-valid `vise.mod.json` (`vise.mod.v1`) for VISE Manager installs, and synced version metadata with Real Florida Overhaul v3.0.0.
+
 ## [1.6.3] - 2026-12-25
 - **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.7.
 
