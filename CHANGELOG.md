@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.8.1] - 2026-12-27
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
 ## [1.8.0] - 2026-12-26
 - **Cleaned Square App Icons, Cash App Bank Swap & Wallpapers (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**
   - Cleaned outer edges on **36 square app icons** so they sit flush inside the square selection ring with zero rounded-mask border artifacts.
