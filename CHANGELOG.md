@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.8.2] - 2026-12-28
+- **App icons are square again.** They were drawn a little too flat since version 1.8.0.
+- **The installer** tells you when your VISE is older than 1.1.0, which can leave far buildings black and signs white, and when your launcher also has a Native version, where VISE cannot load signs, badges and pictures yet.
+
 ## [1.8.1] - 2026-12-27
 - **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
 
