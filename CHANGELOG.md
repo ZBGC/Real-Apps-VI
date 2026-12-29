@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.8.3] - 2026-12-29
+- **The installer** tells you when your VISE is older than 1.2.1.
+
 ## [1.8.2] - 2026-12-28
 - **App icons are square again.** They were drawn a little too flat since version 1.8.0.
 - **The installer** tells you when your VISE is older than 1.1.0, which can leave far buildings black and signs white, and when your launcher also has a Native version, where VISE cannot load signs, badges and pictures yet.
