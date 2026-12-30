@@ -2,7 +2,7 @@
   "schema": "vise.mod.v1",
   "id": "real-apps-vi",
   "name": "Real Apps VI",
-  "version": "1.8.3",
+  "version": "1.8.4",
   "entry": "scripts/real_apps_vi.luau",
   "load_order": 10
 }
